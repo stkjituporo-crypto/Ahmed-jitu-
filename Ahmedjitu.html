@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="bn" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ahmed Jitu (@ahmedjitu3) — Quality Content Creator & Premium Editing</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Hind Siliguri (Bengali) & Plus Jakarta Sans (English) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Google Material Symbols Rounded (Material 3 Standard) -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,500,1,0" />
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', '"Hind Siliguri"', 'sans-serif'],
+                        bengali: ['"Hind Siliguri"', 'sans-serif'],
+                    },
+                    colors: {
+                        // Material Design 3 Dynamic Dark Palette
+                        m3: {
+                            bg: '#111318',
+                            surface: '#191C22',
+                            surfaceContainerLow: '#1D2026',
+                            surfaceContainer: '#23262E',
+                            surfaceContainerHigh: '#2D3039',
+                            surfaceContainerHighest: '#383B45',
+                            primary: '#A8C7FA',
+                            onPrimary: '#062E6F',
+                            primaryContainer: '#0842A0',
+                            onPrimaryContainer: '#D3E3FD',
+                            secondary: '#BEC6DC',
+                            secondaryContainer: '#3E4759',
+                            onSecondaryContainer: '#DAE2F9',
+                            tertiary: '#DDBCE0',
+                            tertiaryContainer: '#573E5C',
+                            onTertiaryContainer: '#FAD8FD',
+                            outline: '#8E9099',
+                            outlineVariant: '#44474F',
+                            onSurface: '#E2E2E9',
+                            onSurfaceVariant: '#C4C6D0',
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-8px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #111318;
+            color: #E2E2E9;
+            font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+            overflow-x: hidden;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        .material-symbols-rounded {
+            font-variation-settings: 'FILL' 1, 'wght' 500, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+            user-select: none;
+        }
+
+        /* M3 Ripple & Elevation Transitions */
+        .m3-card {
+            background-color: #1D2026;
+            border: 1px solid rgba(142, 144, 153, 0.16);
+            transition: transform 0.25s cubic-bezier(0.2, 0, 0, 1), background-color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .m3-card:hover {
+            background-color: #23262E;
+            border-color: rgba(168, 199, 250, 0.35);
+            transform: translateY(-3px);
+        }
+
+        .m3-btn-primary {
+            background: linear-gradient(135deg, #A8C7FA 0%, #7CACF8 100%);
+            color: #062E6F;
+            transition: all 0.2s cubic-bezier(0.2, 0, 0, 1);
+            box-shadow: 0 4px 20px rgba(168, 199, 250, 0.25);
+        }
+
+        .m3-btn-primary:hover {
+            filter: brightness(1.06);
+            box-shadow: 0 6px 26px rgba(168, 199, 250, 0.38);
+            transform: translateY(-1px);
+        }
+
+        .m3-btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        /* Circular SVG Progress Ring */
+        .progress-ring__circle {
+            transition: stroke-dashoffset 0.35s linear;
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+        }
+
+        /* Subtle Ambient Glow */
+        .ambient-glow {
+            background: radial-gradient(circle at 50% 0%, rgba(168, 199, 250, 0.14) 0%, rgba(221, 188, 224, 0.06) 40%, rgba(17, 19, 24, 0) 75%);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between selection:bg-m3-primary selection:text-m3-onPrimary">
+
+    <!-- Ambient Background Glow -->
+    <div class="fixed inset-0 ambient-glow pointer-events-none z-0"></div>
+
+    <!-- Top Material 3 App Bar -->
+    <header class="sticky top-0 z-30 backdrop-blur-xl bg-m3-bg/80 border-b border-m3-outlineVariant/30">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div class="w-10 h-10 rounded-2xl bg-m3-primaryContainer text-m3-onPrimaryContainer flex items-center justify-center shadow-inner">
+                    <span class="material-symbols-rounded text-2xl">movie_filter</span>
+                </div>
+                <div>
+                    <span class="font-bold text-base sm:text-lg tracking-tight text-m3-onSurface block leading-none">AHMED JITU</span>
+                    <span class="text-xs text-m3-primary font-medium">@ahmedjitu3</span>
+                </div>
+            </div>
+
+            <button onclick="startTelegramRedirect()" class="m3-btn-primary px-4 sm:px-5 py-2.5 rounded-full font-bold text-xs sm:text-sm flex items-center gap-2 cursor-pointer">
+                <span class="material-symbols-rounded text-lg">send</span>
+                <span>Join Telegram</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-10 sm:space-y-14">
+
+        <!-- HERO SECTION (M3 Surface Container) -->
+        <section class="relative overflow-hidden rounded-[28px] sm:rounded-[36px] bg-m3-surfaceContainerLow border border-m3-outlineVariant/40 p-6 sm:p-10 md:p-12 shadow-2xl">
+            <!-- Decorative Glow Orbs -->
+            <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-m3-primary/15 blur-3xl pointer-events-none animate-pulse-slow"></div>
+            <div class="absolute -bottom-24 -left-24 w-72 h-72 rounded-full bg-m3-tertiary/15 blur-3xl pointer-events-none animate-pulse-slow"></div>
+
+            <div class="relative z-10 flex flex-col items-center text-center max-w-3xl mx-auto space-y-6">
+                
+                <!-- Top M3 Pill Badge -->
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-m3-tertiaryContainer/80 text-m3-onTertiaryContainer border border-m3-tertiary/30 text-xs sm:text-sm font-bold tracking-wider uppercase shadow-sm">
+                    <span class="material-symbols-rounded text-amber-300 text-lg">workspace_premium</span>
+                    <span>👑 QUALITY CONTENT CREATOR</span>
+                </div>
+
+                <!-- Main Headline -->
+                <div class="space-y-3">
+                    <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-m3-onSurface leading-tight">
+                        🎬 <span class="bg-gradient-to-r from-m3-primary via-blue-200 to-m3-tertiary bg-clip-text text-transparent">PREMIUM EDITING</span>
+                    </h1>
+                    <p class="text-xl sm:text-2xl md:text-3xl font-bold text-m3-onSurface/95">
+                        🚀 Turning Ideas Into Masterpieces
+                    </p>
+                </div>
+
+                <!-- Subheadline Values -->
+                <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 text-sm sm:text-base font-semibold text-m3-onSecondaryContainer">
+                    <span class="px-3.5 py-1.5 rounded-full bg-m3-secondaryContainer/70 border border-m3-outlineVariant/40 flex items-center gap-1.5">
+                        <span class="material-symbols-rounded text-m3-primary text-base">auto_awesome</span>
+                        Creativity
+                    </span>
+                    <span class="text-m3-outline">•</span>
+                    <span class="px-3.5 py-1.5 rounded-full bg-m3-secondaryContainer/70 border border-m3-outlineVariant/40 flex items-center gap-1.5">
+                        <span class="material-symbols-rounded text-m3-tertiary text-base">verified</span>
+                        Quality
+                    </span>
+                    <span class="text-m3-outline">•</span>
+                    <span class="px-3.5 py-1.5 rounded-full bg-m3-secondaryContainer/70 border border-m3-outlineVariant/40 flex items-center gap-1.5">
+                        <span class="material-symbols-rounded text-emerald-300 text-base">diamond</span>
+                        Perfection
+                    </span>
+                </div>
+
+                <!-- Engaging Bengali Hook -->
+                <p class="font-bengali text-m3-onSurfaceVariant text-base sm:text-lg max-w-2xl leading-relaxed">
+                    সাধারণ ভিডিওকে অসাধারণ সিনেম্যাটিক মাস্টারপিসে রূপান্তর করতে চান? <strong class="text-m3-primary font-semibold">TikTok 4K 120 FPS Upload Method</strong>, প্রিমিয়াম কালার গ্রেডিং (CC), এক্সক্লুসিভ XML ফাইল এবং প্রো এডিটিং সিক্রেট পেতে এখনই আমাদের অফিশিয়াল টেলিগ্রাম চ্যানেলে যুক্ত হোন!
+                </p>
+
+                <!-- Primary CTA & Telegram Handle Box -->
+                <div class="w-full sm:w-auto flex flex-col sm:flex-row items-center justify-center gap-3.5 pt-2">
+                    <button onclick="startTelegramRedirect()" class="w-full sm:w-auto m3-btn-primary px-8 py-4 rounded-full font-extrabold text-base sm:text-lg flex items-center justify-center gap-3 cursor-pointer">
+                        <span class="material-symbols-rounded text-2xl">send</span>
+                        <span>Join Telegram Channel</span>
+                    </button>
+
+                    <button onclick="copyHandle()" class="w-full sm:w-auto px-6 py-4 rounded-full bg-m3-surfaceContainerHigh hover:bg-m3-surfaceContainerHighest text-m3-onSurface border border-m3-outlineVariant/60 font-semibold text-sm sm:text-base flex items-center justify-center gap-2.5 transition-all cursor-pointer">
+                        <span class="material-symbols-rounded text-m3-primary text-xl">alternate_email</span>
+                        <span>📩 @ahmedjitu3</span>
+                        <span class="material-symbols-rounded text-m3-onSurfaceVariant text-lg">content_copy</span>
+                    </button>
+                </div>
+
+                <!-- Trust Micro-Indicator -->
+                <div class="flex items-center gap-2 text-xs text-m3-onSurfaceVariant pt-1">
+                    <span class="material-symbols-rounded text-emerald-400 text-base">bolt</span>
+                    <span>১০০% ফ্রি প্রিমিয়াম রিসোর্স ও ডেইলি আপডেট • বাটনে ক্লিক করার ১৫ সেকেন্ড পর টেলিগ্রামে নিয়ে যাওয়া হবে</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED HIGHLIGHT: TIKTOK 4K 120 FPS UPLOAD METHOD -->
+        <section class="rounded-[28px] bg-gradient-to-br from-m3-primaryContainer/45 via-m3-surfaceContainer to-m3-tertiaryContainer/35 border border-m3-primary/35 p-6 sm:p-8 md:p-10 shadow-xl">
+            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                <div class="space-y-4 max-w-2xl">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-m3-primary/20 text-m3-primary text-xs font-bold uppercase tracking-wider">
+                        <span class="material-symbols-rounded text-base">4k</span>
+                        <span>VIRAL SECRET METHOD</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-m3-onSurface flex items-center gap-2.5">
+                        <span>TikTok 4K 120 FPS Smooth Upload Method</span>
+                    </h2>
+                    <p class="font-bengali text-m3-onSurfaceVariant text-sm sm:text-base leading-relaxed">
+                        ভিডিও আপলোড করার পর কোয়ালিটি নষ্ট হয়ে যায়? ফ্রেম ড্রপ করে? আমাদের টেলিগ্রাম চ্যানেলে পেয়ে যাবেন <strong class="text-m3-onSurface">Ultra-Smooth 4K 120 FPS Upload Method</strong>, গোপন এক্সপোর্ট সেটিংস এবং হাই-বিটরেট রেন্ডারিং টিপস—যা আপনার ভিডিওকে করবে একদম ক্রিস্টাল ক্লিয়ার ও মাখনের মতো স্মুথ!
+                    </p>
+                    <div class="flex flex-wrap gap-2 pt-1">
+                        <span class="px-3 py-1 rounded-xl bg-m3-surfaceContainerHighest/80 text-m3-onSurface text-xs font-medium flex items-center gap-1.5">
+                            <span class="material-symbols-rounded text-m3-primary text-sm">hd</span> Zero Compression
+                        </span>
+                        <span class="px-3 py-1 rounded-xl bg-m3-surfaceContainerHighest/80 text-m3-onSurface text-xs font-medium flex items-center gap-1.5">
+                            <span class="material-symbols-rounded text-m3-tertiary text-sm">speed</span> 120 FPS Butter Smooth
+                        </span>
+                        <span class="px-3 py-1 rounded-xl bg-m3-surfaceContainerHighest/80 text-m3-onSurface text-xs font-medium flex items-center gap-1.5">
+                            <span class="material-symbols-rounded text-emerald-300 text-sm">trending_up</span> Viral Quality Boost
+                        </span>
+                    </div>
+                </div>
+
+                <div class="w-full md:w-auto shrink-0">
+                    <button onclick="startTelegramRedirect()" class="w-full md:w-auto px-6 py-4 rounded-2xl bg-m3-primary text-m3-onPrimary font-bold text-sm sm:text-base flex items-center justify-center gap-2.5 hover:brightness-105 transition-all shadow-lg cursor-pointer">
+                        <span class="material-symbols-rounded">lock_open</span>
+                        <span>Unlock 4K Method</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- WHAT YOU WILL GET (M3 Cards Grid) -->
+        <section class="space-y-6">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 px-1">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-m3-primary">EXCLUSIVE BENEFITS</span>
+                    <h2 class="text-2xl sm:text-3xl font-extrabold text-m3-onSurface mt-1">
+                        কেন আমাদের টেলিগ্রামে জয়েন করবেন?
+                    </h2>
+                </div>
+                <p class="font-bengali text-sm text-m3-onSurfaceVariant">সব প্রিমিয়াম কন্টেন্ট এক জায়গায়</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5">
+                
+                <!-- Card 1 -->
+                <div class="m3-card rounded-[24px] p-6 space-y-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-m3-primaryContainer text-m3-onPrimaryContainer flex items-center justify-center">
+                        <span class="material-symbols-rounded text-2xl">palette</span>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-m3-onSurface">
+                        Premium CC & Color Grading Presets
+                    </h3>
+                    <p class="font-bengali text-sm sm:text-base text-m3-onSurfaceVariant leading-relaxed">
+                        Alight Motion, CapCut এবং After Effects-এর জন্য প্রফেশনাল HDR, Dark Moody এবং Cinematic কালার কারেকশন (CC) প্রিসেট একদম ফ্রিতে ডাউনলোড করুন।
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="m3-card rounded-[24px] p-6 space-y-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-m3-tertiaryContainer text-m3-onTertiaryContainer flex items-center justify-center">
+                        <span class="material-symbols-rounded text-2xl">folder_zip</span>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-m3-onSurface">
+                        Trending XML, Shakes & Velocity Packs
+                    </h3>
+                    <p class="font-bengali text-sm sm:text-base text-m3-onSurfaceVariant leading-relaxed">
+                        ভাইরাল ট্রেন্ডিং এডিটের রেডিমেড XML ফাইল, স্মুথ ভেলোসিটি গ্রাফ, শেক ইফেক্ট এবং হাই-কোয়ালিটি সাউন্ড ইফেক্ট (SFX) প্যাক নিয়মিত শেয়ার করা হয়।
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="m3-card rounded-[24px] p-6 space-y-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-m3-secondaryContainer text-m3-onSecondaryContainer flex items-center justify-center">
+                        <span class="material-symbols-rounded text-2xl">school</span>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-m3-onSurface">
+                        Step-by-Step Pro Editing Tutorials
+                    </h3>
+                    <p class="font-bengali text-sm sm:text-base text-m3-onSurfaceVariant leading-relaxed">
+                        বিগিনার থেকে প্রো লেভেলের এডিটর হয়ে উঠতে সহজ ভাষায় সিক্রেট টিউটোরিয়াল, কোয়ালিটি এনহ্যান্সমেন্ট ট্রিকস এবং পার্সোনাল গাইডলাইন পাবেন।
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="m3-card rounded-[24px] p-6 space-y-3.5">
+                    <div class="w-12 h-12 rounded-2xl bg-emerald-950 text-emerald-300 border border-emerald-700/40 flex items-center justify-center">
+                        <span class="material-symbols-rounded text-2xl">groups</span>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-m3-onSurface">
+                        Active Creator Community & VIP Support
+                    </h3>
+                    <p class="font-bengali text-sm sm:text-base text-m3-onSurfaceVariant leading-relaxed">
+                        এডিটিং নিয়ে যেকোনো সমস্যায় সরাসরি সাপোর্ট পান এবং দেশের সেরা কন্টেন্ট ক্রিয়েটরদের কমিউনিটির সাথে যুক্ত হয়ে নিজের স্কিল আরও উন্নত করুন।
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- BOTTOM CONVERSION CARD -->
+        <section class="rounded-[28px] bg-m3-surfaceContainer border border-m3-outlineVariant/50 p-6 sm:p-10 text-center space-y-6">
+            <div class="inline-flex items-center justify-center w-16 h-16 rounded-3xl bg-m3-primaryContainer text-m3-onPrimaryContainer mx-auto animate-float">
+                <span class="material-symbols-rounded text-4xl">rocket_launch</span>
+            </div>
+            
+            <div class="space-y-2 max-w-xl mx-auto">
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-m3-onSurface">
+                    আপনার এডিটিং লেভেল আপগ্রেড করতে প্রস্তুত?
+                </h2>
+                <p class="font-bengali text-m3-onSurfaceVariant text-sm sm:text-base">
+                    নিচের বাটনে ক্লিক করে <span class="text-m3-primary font-semibold">@ahmedjitu3</span> টেলিগ্রাম চ্যানেলে জয়েন করুন এবং আজই আপনার প্রথম মাস্টারপিস তৈরি শুরু করুন!
+                </p>
+            </div>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                <button onclick="startTelegramRedirect()" class="w-full sm:w-auto m3-btn-primary px-8 py-4 rounded-full font-extrabold text-base flex items-center justify-center gap-2.5 cursor-pointer">
+                    <span class="material-symbols-rounded text-xl">send</span>
+                    <span>📩 TELEGRAM: @ahmedjitu3</span>
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="relative z-10 border-t border-m3-outlineVariant/30 bg-m3-surface/60 py-6 mt-8">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-m3-onSurfaceVariant">
+            <div class="flex items-center gap-2">
+                <span class="material-symbols-rounded text-m3-primary text-lg">verified</span>
+                <span>© 2026 <strong class="text-m3-onSurface">Ahmed Jitu (@ahmedjitu3)</strong> • All Rights Reserved</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <span>Creativity • Quality • Perfection</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================================================================== -->
+    <!-- MATERIAL DESIGN 3 DARK COUNTDOWN DIALOG (15-SECOND REDIRECT MODAL)    -->
+    <!-- ===================================================================== -->
+    <div id="redirectModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/75 backdrop-blur-md transition-opacity duration-300" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        
+        <!-- M3 Surface Container High (Strictly Dark Non-White Surface) -->
+        <div class="w-full max-w-md rounded-[28px] bg-m3-surfaceContainerHigh border border-m3-outlineVariant/60 p-6 sm:p-8 shadow-2xl text-center space-y-6 transform transition-all scale-100">
+            
+            <!-- Top Icon & Header -->
+            <div class="space-y-2">
+                <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-m3-primaryContainer/70 text-m3-onPrimaryContainer text-xs font-bold">
+                    <span class="material-symbols-rounded text-sm">security</span>
+                    <span>SECURE TELEGRAM REDIRECT</span>
+                </div>
+                <h3 id="modalTitle" class="text-xl sm:text-2xl font-extrabold text-m3-onSurface">
+                    টেলিগ্রাম চ্যানেলে সংযুক্ত করা হচ্ছে...
+                </h3>
+                <p id="statusMessage" class="font-bengali text-sm text-m3-onSurfaceVariant">
+                    প্রিমিয়াম রিসোর্স ও TikTok 4K 120 FPS মেথড আনলক হচ্ছে...
+                </p>
+            </div>
+
+            <!-- Circular Countdown Ring -->
+            <div class="relative w-36 h-36 mx-auto flex items-center justify-center">
+                <svg class="w-36 h-36" viewBox="0 0 120 120">
+                    <!-- Background Track -->
+                    <circle
+                        class="text-m3-surfaceContainerHighest"
+                        stroke-width="8"
+                        stroke="currentColor"
+                        fill="transparent"
+                        r="52"
+                        cx="60"
+                        cy="60"
+                    />
+                    <!-- Active Progress Stroke -->
+                    <circle
+                        id="progressCircle"
+                        class="progress-ring__circle text-m3-primary"
+                        stroke-width="8"
+                        stroke-linecap="round"
+                        stroke="currentColor"
+                        fill="transparent"
+                        r="52"
+                        cx="60"
+                        cy="60"
+                        stroke-dasharray="326.72"
+                        stroke-dashoffset="0"
+                    />
+                </svg>
+                <div class="absolute inset-0 flex flex-col items-center justify-center">
+                    <span id="countdownNumber" class="text-4xl font-extrabold text-m3-primary tabular-nums">15</span>
+                    <span class="text-[11px] font-semibold uppercase tracking-wider text-m3-onSurfaceVariant">Seconds</span>
+                </div>
+            </div>
+
+            <!-- Channel Preview Pill -->
+            <div class="rounded-2xl bg-m3-surfaceContainer p-3.5 border border-m3-outlineVariant/40 flex items-center justify-between text-left">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-full bg-m3-primary text-m3-onPrimary flex items-center justify-center font-bold">
+                        <span class="material-symbols-rounded">send</span>
+                    </div>
+                    <div>
+                        <div class="text-sm font-bold text-m3-onSurface">Ahmed Jitu Official</div>
+                        <div class="text-xs text-m3-primary">t.imem.me/ahmedjitu3</div>
+                    </div>
+                </div>
+                <span class="material-symbols-rounded text-emerald-400">verified</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                <button onclick="cancelRedirect()" class="w-full sm:w-1/3 py-3.5 px-4 rounded-full bg-m3-surfaceContainerHighest hover:bg-m3-outlineVariant/40 text-m3-onSurface font-semibold text-sm transition-colors cursor-pointer">
+                    বাতিল করুন
+                </button>
+                <a id="directOpenBtn" href="https://t.imem.me/ahmedjitu3" target="_blank" rel="noopener noreferrer" class="w-full sm:w-2/3 py-3.5 px-5 rounded-full bg-m3-surfaceContainer text-m3-onSurfaceVariant border border-m3-outlineVariant/50 font-bold text-sm flex items-center justify-center gap-2 pointer-events-none opacity-60 transition-all">
+                    <span class="material-symbols-rounded text-lg">hourglass_top</span>
+                    <span id="directBtnText">১৫ সেকেন্ড অপেক্ষা করুন...</span>
+                </a>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- M3 Dark Snackbar Toast (For Copy Feedback) -->
+    <div id="m3Snackbar" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden items-center gap-3 px-5 py-3.5 rounded-2xl bg-m3-surfaceContainerHighest text-m3-onSurface border border-m3-outlineVariant shadow-2xl text-sm font-medium">
+        <span class="material-symbols-rounded text-m3-primary text-xl">check_circle</span>
+        <span id="snackbarText">Username @ahmedjitu3 কপি করা হয়েছে!</span>
+    </div>
+
+    <!-- JavaScript Logic for 15-Second Countdown & Interactions -->
+    <script>
+        const TELEGRAM_URL = "https://t.imem.me/ahmedjitu3";
+        const TOTAL_SECONDS = 15;
+        
+        let countdownTimer = null;
+        let remainingSeconds = TOTAL_SECONDS;
+
+        const modal = document.getElementById('redirectModal');
+        const countdownNumber = document.getElementById('countdownNumber');
+        const statusMessage = document.getElementById('statusMessage');
+        const progressCircle = document.getElementById('progressCircle');
+        const directOpenBtn = document.getElementById('directOpenBtn');
+        const directBtnText = document.getElementById('directBtnText');
+
+        // SVG Circle Circumference calculation (2 * PI * r where r = 52)
+        const radius = 52;
+        const circumference = 2 * Math.PI * radius;
+        progressCircle.style.strokeDasharray = `${circumference} ${circumference}`;
+
+        function setProgress(percent) {
+            const offset = circumference - (percent / 100) * circumference;
+            progressCircle.style.strokeDashoffset = offset;
+        }
+
+        function updateStatusText(sec) {
+            if (sec > 10) {
+                statusMessage.textContent = "👑 কানেকশন ভেরিফাই করা হচ্ছে... অনুগ্রহ করে অপেক্ষা করুন।";
+            } else if (sec > 5) {
+                statusMessage.textContent = "🎬 TikTok 4K 120 FPS মেথড ও প্রিমিয়াম রিসোর্স প্রস্তুত হচ্ছে...";
+            } else if (sec > 0) {
+                statusMessage.textContent = "🚀 প্রায় প্রস্তুত! আর মাত্র কয়েক সেকেন্ড পর টেলিগ্রামে নিয়ে যাওয়া হবে...";
+            } else {
+                statusMessage.textContent = "✅ সম্পন্ন! আপনাকে এখন টেলিগ্রামে নিয়ে যাওয়া হচ্ছে...";
+            }
+        }
+
+        function startTelegramRedirect() {
+            // Reset state
+            clearInterval(countdownTimer);
+            remainingSeconds = TOTAL_SECONDS;
+            countdownNumber.textContent = remainingSeconds;
+            setProgress(100);
+            updateStatusText(remainingSeconds);
+
+            // Lock direct button initially until 15 seconds finish
+            directOpenBtn.classList.add('pointer-events-none', 'opacity-60', 'bg-m3-surfaceContainer', 'text-m3-onSurfaceVariant');
+            directOpenBtn.classList.remove('m3-btn-primary');
+            directBtnText.textContent = `${remainingSeconds} সেকেন্ড অপেক্ষা করুন...`;
+
+            // Show M3 Modal
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+
+            // Start 1-second interval
+            countdownTimer = setInterval(() => {
+                remainingSeconds--;
+                countdownNumber.textContent = Math.max(0, remainingSeconds);
+                
+                const progressPercent = (remainingSeconds / TOTAL_SECONDS) * 100;
+                setProgress(progressPercent);
+                updateStatusText(remainingSeconds);
+
+                if (remainingSeconds > 0) {
+                    directBtnText.textContent = `${remainingSeconds} সেকেন্ড অপেক্ষা করুন...`;
+                } else {
+                    clearInterval(countdownTimer);
+                    
+                    // Enable manual button as fallback in case browser blocks auto-redirect
+                    directOpenBtn.classList.remove('pointer-events-none', 'opacity-60', 'bg-m3-surfaceContainer', 'text-m3-onSurfaceVariant');
+                    directOpenBtn.classList.add('m3-btn-primary');
+                    directOpenBtn.innerHTML = `<span class="material-symbols-rounded text-lg">open_in_new</span><span>এখনই টেলিগ্রামে যান</span>`;
+
+                    // Redirect automatically after 15 seconds
+                    window.location.href = TELEGRAM_URL;
+                }
+            }, 1000);
+        }
+
+        function cancelRedirect() {
+            clearInterval(countdownTimer);
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Copy @ahmedjitu3 handle using execCommand for full compatibility
+        function copyHandle() {
+            const tempInput = document.createElement('input');
+            tempInput.value = '@ahmedjitu3';
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showSnackbar('টেলিগ্রাম ইউজারনেম @ahmedjitu3 কপি হয়েছে!');
+            } catch (err) {
+                showSnackbar('ইউজারনেম: @ahmedjitu3');
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        let snackbarTimeout;
+        function showSnackbar(message) {
+            const snackbar = document.getElementById('m3Snackbar');
+            const snackbarText = document.getElementById('snackbarText');
+            snackbarText.textContent = message;
+            
+            snackbar.classList.remove('hidden');
+            snackbar.classList.add('flex');
+
+            clearTimeout(snackbarTimeout);
+            snackbarTimeout = setTimeout(() => {
+                snackbar.classList.add('hidden');
+                snackbar.classList.remove('flex');
+            }, 3000);
+        }
+
+        // Close modal on Escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !modal.classList.contains('hidden')) {
+                cancelRedirect();
+            }
+        });
+    </script>
+</body>
+</html>
